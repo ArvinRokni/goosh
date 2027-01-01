@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>گوش — پخش همزمان</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <h1>گوش</h1>
+    </div>
+
+    <div class="card">
+      <p id="status" class="status">در حال اتصال…</p>
+
+      <button id="joinBtn" class="join-btn" hidden>🔊 روشن کردن صدا</button>
+      <p id="joinHint" class="join-hint" hidden>
+        به‌خاطر محدودیت مرورگرها، فقط یک‌بار لازمه لمس کنید تا صدا روی این گوشی فعال بشه.
+      </p>
+
+      <div id="nowPlaying" class="now-playing" hidden>
+        <div id="disc" class="disc"></div>
+        <div class="track-title" id="trackTitle">—</div>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <div class="time-row">
+          <span id="timeElapsed">00:00</span>
+          <span id="timeTotal">00:00</span>
+        </div>
+        <div class="sync-info" id="syncInfo"></div>
+
+        <div class="trim">
+          <div class="trim-label">
+            تنظیم دستی سینک روی این گوشی: <span id="trimValue">۰</span> ms
+          </div>
+          <div class="trim-buttons">
+            <button class="trim-btn" data-adjust="-100">‑۱۰۰</button>
+            <button class="trim-btn" data-adjust="-25">‑۲۵</button>
+            <button class="trim-btn trim-reset" data-adjust="reset">صفر</button>
+            <button class="trim-btn" data-adjust="25">+۲۵</button>
+            <button class="trim-btn" data-adjust="100">+۱۰۰</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
